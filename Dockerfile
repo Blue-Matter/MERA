@@ -9,16 +9,16 @@ LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
 # system libraries of general use
 RUN apt-get update && apt-get install -y \
     sudo \
-	build-essential \
+    build-essential \
     pandoc \
     pandoc-citeproc \
-	libcurl4-openssl-dev \    
+    libcurl4-openssl-dev \    
     libcairo2-dev \
     libxt-dev \
     libssl-dev \
     libssh2-1-dev \
-	libfontconfig1-dev \
-	libxml2 
+    libfontconfig1-dev \
+    libxml2 
 	
 	
 	#libcurl4-gnutls-dev \
