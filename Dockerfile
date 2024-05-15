@@ -15,13 +15,11 @@ RUN apt-get update && apt-get install -y \
     libcurl4-openssl-dev \    
     libcairo2-dev \
     libxt-dev \
+    libxml2-dev \ 
     libssl-dev \
     libssh2-1-dev \
-    libfontconfig1-dev \
-    libxml2 
+    libfontconfig1-dev 
 	
-	
-	#libcurl4-gnutls-dev \
 
 # install basic shiny functionality to R
 RUN R -e "install.packages(c('shiny', 'rmarkdown', 'remotes', 'openMSE'), repos='https://cloud.r-project.org/')"
