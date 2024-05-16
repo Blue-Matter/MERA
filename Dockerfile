@@ -8,13 +8,14 @@ RUN apt-get update && apt-get install -y \
     sudo \
     build-essential \
     pandoc \
-    libcurl4-openssl \    
-    libcairo2 \
-    libxt \
-    libxml2 \ 
+    openssl \    
     libssl \
-    libssh2-1 \
-    libfontconfig1 
+    libcairo2-dev \
+    libxt-dev \
+    libxml2-dev \ 
+    libssl-dev \
+    libssh2-1-dev \
+    libfontconfig1-dev 
 
 # pandoc-citeproc \ removed from below pandoc May 2024 when migrating to AWS Graviton
 
