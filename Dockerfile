@@ -4,9 +4,7 @@ FROM r-base
 LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
 
 # system libraries of general use
-RUN apt-get install aptitude
-
-RUN aptitude install -y \
+RUN apt-get update && apt-get install -y \
     sudo \
     build-essential \
     pandoc \
@@ -16,6 +14,7 @@ RUN apt-get update && apt-get install -y \
     libssl-dev 
 
 RUN apt-get update && apt-get install -y \
+    libpcre2-8-0 \
     libcairo2-dev 
     
 RUN apt-get update && apt-get install -y \
