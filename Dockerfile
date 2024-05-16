@@ -1,4 +1,4 @@
-FROM rocker/r-ubuntu
+FROM rocker/r-base
 
 # add the maintainer of this Docker image (this should be you in this case)
 LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
