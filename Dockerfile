@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y \
     libssl-dev 
 
 RUN apt-get update && apt-get install -y \
-    libpcre2-8-0 \
+    libpcre2-dev \
     libcairo2-dev 
     
 RUN apt-get update && apt-get install -y \
