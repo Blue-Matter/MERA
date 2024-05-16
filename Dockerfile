@@ -1,4 +1,4 @@
-FROM rocker/shiny
+FROM r-base
 
 # add the maintainer of this Docker image (this should be you in this case)
 LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
@@ -28,8 +28,8 @@ LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
 # pandoc-citeproc \ removed from below pandoc May 2024 when migrating to AWS Graviton
 
 # install basic shiny functionality to R
-# RUN R -e "install.packages(c('shiny', 'rmarkdown', 'remotes', 'openMSE'), repos='https://cloud.r-project.org/')"
-RUN R -e "install.packages(c('remotes', 'openMSE'), repos='https://cloud.r-project.org/')"
+RUN R -e "install.packages(c('shiny', 'rmarkdown', 'remotes', 'openMSE'), repos='https://cloud.r-project.org/')"
+
 
 # install Github versions of openMSE packages	 
 RUN R -e "remotes::install_github(c('blue-matter/MSEtool', 'blue-matter/DLMtool', 'blue-matter/SAMtool', 'blue-matter/MSEextra'))"
