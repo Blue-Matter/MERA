@@ -5,16 +5,18 @@ LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
 
 # system libraries of general use
 RUN apt-get update && apt-get install -y \
-    sudo 
-    
-RUN apt-get update && apt-get install -y \
+    sudo \
     build-essential \
     pandoc \
     openssl 
     
 RUN apt-get update && apt-get install -y \
-    libssl-dev \
-    libcairo2-dev \
+    libssl-dev 
+
+RUN apt-get update && apt-get install -y \
+    libcairo2-dev 
+    
+RUN apt-get update && apt-get install -y \
     libxt-dev 
 
 RUN apt-get update && apt-get install -y \
