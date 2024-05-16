@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y \
     build-essential \
     pandoc \
     openssl \    
-    libssl \
+    libssl-dev \
     libcairo2-dev \
     libxt-dev \
     libxml2-dev \ 
