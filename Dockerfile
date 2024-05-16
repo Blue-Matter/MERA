@@ -8,7 +8,6 @@ RUN apt-get update && apt-get install -y \
     sudo \
     build-essential \
     pandoc \
-    pandoc-citeproc \
     libcurl4-openssl-dev \    
     libcairo2-dev \
     libxt-dev \
@@ -16,7 +15,8 @@ RUN apt-get update && apt-get install -y \
     libssl-dev \
     libssh2-1-dev \
     libfontconfig1-dev 
-	
+
+# pandoc-citeproc \ removed from below pandoc May 2024 when migrating to AWS Graviton
 
 # install basic shiny functionality to R
 RUN R -e "install.packages(c('shiny', 'rmarkdown', 'remotes', 'openMSE'), repos='https://cloud.r-project.org/')"
