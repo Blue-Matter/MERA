@@ -4,7 +4,9 @@ FROM r-base
 LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
 
 # system libraries of general use
-RUN apt-get update && apt-get install -y \
+RUN apt-get install aptitude
+
+RUN aptitude install -y \
     sudo \
     build-essential \
     pandoc \
