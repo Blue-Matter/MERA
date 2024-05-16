@@ -4,7 +4,11 @@ FROM r-base
 LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
 
 # system libraries of general use
-# # RUN apt-get update && apt-get install -y \
+ RUN apt-get update && apt-get install -y \
+    libcurl4-openssl-dev \
+    libxml2-dev \
+    libfontconfig1-dev \
+    libssl-dev
 #     sudo \
 #     build-essential \
 #     pandoc \
@@ -28,11 +32,11 @@ LABEL maintainer "Adrian Hordyk <adrian@bluematterscience.com>"
 # pandoc-citeproc \ removed from below pandoc May 2024 when migrating to AWS Graviton
 
 # install basic shiny functionality to R
-RUN R -e "install.packages(c('shiny', 'rmarkdown', 'remotes', 'openMSE'), repos='https://cloud.r-project.org/')"
+RUN R -e "install.packages(c('shiny', 'rmarkdown', 'remotes'), repos='https://cloud.r-project.org/')"
 
 
 # install Github versions of openMSE packages	 
-RUN R -e "remotes::install_github(c('blue-matter/MSEtool', 'blue-matter/DLMtool', 'blue-matter/SAMtool', 'blue-matter/MSEextra'))"
+RUN R -e "remotes::install_github(c('blue-matter/openMSE', 'blue-matter/MSEextra'), dependencies=TRUE)"
 
 # install R package from shiny_live branch
 RUN R -e "remotes::install_github('blue-matter/MERA', 'shiny_live')"
