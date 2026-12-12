@@ -1,4 +1,4 @@
-# MERA
+# MERA <a href="https://www.merafish.org/"><img src="man/figures/logo.png" align="right" height="139" alt="MERA website" /></a>
 
 ### Introduction 
 Fisheries managers are in need of quantitative tools to inform decisions regarding selection of robust management practices, prioritizing research gaps, and stocks to focus on, particularly where there are limited resources or data. To support these decisions, the use of Management Strategy Evaluation (MSE), i.e., closed loop simulation-testing of harvest strategy performance, is widely regarded as best practice.
