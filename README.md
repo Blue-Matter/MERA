@@ -12,7 +12,7 @@ The framework links a quantitative questionnaire and data input standard to a fl
 
 MERA includes more than 30 approaches for estimating population status from varying data types and more than 100 fishery management options.
 
-A comprehensive user guide is available [here](https://blue-matter.github.io/openMSE/MERA-User-Guide.html). The [MERA library](https://www.merafish.org/library/) contains over 30 case studies that can be used to explore the app.     
+A comprehensive user guide is available [here](https://blue-matter.github.io/MERA/MERA-User-Guide.html). The [MERA library](https://www.merafish.org/library/) contains over 30 case studies that can be used to explore the app.     
 
 MERA was commissioned by the [Marine Stewardship Council](https://www.msc.org) and developed by [ Blue Matter Science](https://www.bluematterscience.com). Additional support is gratefully acknowledged from the [Natural Resources Defense Council](https://www.nrdc.org/). 
 
